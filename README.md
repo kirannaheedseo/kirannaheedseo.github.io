@@ -1,6 +1,6 @@
 # Kiran Naheed Akhtar: portfolio website
 
-Static website (HTML, CSS and vanilla JavaScript) for GitHub Pages. No build step, no external fonts, no tracking.
+Static website (HTML, CSS and vanilla JavaScript) for GitHub Pages. No build step and no external fonts. Google Analytics loads only after a visitor accepts it.
 
 ## Publish
 
@@ -16,4 +16,5 @@ The canonical URL, social image, structured data, sitemap and robots.txt all use
 
 - Text, links and structured data: `index.html`
 - Colours and layout: `assets/style.css`
+- Google Analytics ID and cookie choice: `assets/consent.js` (empty ID means no banner and no tracking). Keep `privacy.html` in step with it.
 - After a real content change, update `dateModified` in `index.html` and `lastmod` in `sitemap.xml`.
