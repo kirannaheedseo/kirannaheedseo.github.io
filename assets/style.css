@@ -139,3 +139,16 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);ga
 @media (max-width:420px){.facts div{grid-template-columns:1fr;gap:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.site-header{position:static}nav,.menu-button,.skip{display:none!important}}
+
+/* Cookie choice and privacy page */
+.consent{position:fixed;z-index:15;left:1rem;right:1rem;bottom:1rem;max-width:34rem;background:#fff;color:var(--ink);border:1px solid var(--navy);border-radius:4px;padding:1.1rem 1.25rem;box-shadow:0 8px 28px rgba(0,26,65,.18);font-size:1rem;line-height:1.5}
+.consent div{display:flex;gap:.75rem;margin-top:.9rem}
+.consent button{flex:1;min-height:44px;font:600 1rem var(--sans);color:#fff;background:var(--navy);border:0;border-radius:4px;cursor:pointer}
+.consent button:hover{background:var(--navy-2)}
+.footer-links{grid-column:-2/-1}
+.cookie-settings{font:inherit;color:var(--navy-2);background:none;border:0;padding:0;margin-left:1.25rem;text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
+.policy{max-width:44rem;padding-block:3.5rem}
+.policy h1{font-size:clamp(2.2rem,1.6rem + 2.4vw,3.2rem);line-height:1.1}
+.policy h2{font-size:1.5rem;margin-top:2.25rem}
+.policy p,.policy ul{margin-top:.75rem}
+.policy ul{list-style:disc;padding-left:1.25rem}
