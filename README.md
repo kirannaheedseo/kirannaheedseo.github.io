@@ -15,6 +15,7 @@ The canonical URL, social image, structured data, sitemap and robots.txt all use
 ## Update
 
 - Text, links and structured data: `index.html`
+- Service page: `technical-seo-mortgage-brokers/index.html`
 - Colours and layout: `assets/style.css`
 - Google Analytics ID and cookie choice: `assets/consent.js` (empty ID means no banner and no tracking). Keep `privacy.html` in step with it.
-- After a real content change, update `dateModified` in `index.html` and `lastmod` in `sitemap.xml`.
+- After a real content change, update `dateModified` in `index.html` to the real time and `lastmod` in `sitemap.xml`.
