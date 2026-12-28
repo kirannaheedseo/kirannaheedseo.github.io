@@ -177,3 +177,8 @@ h1 .role{display:block;font-family:var(--sans);line-height:1.4;letter-spacing:0}
 /* Comfortable tap targets */
 .certs a,.email a,.routes a,footer a,.cookie-settings{display:inline-block;padding-block:.25rem}
 .note{margin-top:1.5rem;max-width:44rem;color:var(--muted)}
+.chart{margin:2.5rem 0 0;max-width:950px}
+.chart img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.chart figcaption{margin-top:.75rem;color:var(--muted)}
+.only-small{display:none}
+@media (max-width:760px){.only-small{display:inline}}
