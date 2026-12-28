@@ -156,7 +156,7 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);ga
 /* Service page */
 h1 .role{display:block;font-family:var(--sans);line-height:1.4;letter-spacing:0}
 .page-hero{border-bottom:1px solid var(--line);padding-block:clamp(1.5rem,1rem + 2vw,2.5rem) clamp(3rem,2.5rem + 3vw,5.5rem)}
-.page-hero h1{max-width:16ch;font-size:clamp(2.5rem,1.5rem + 4vw,4.4rem);line-height:1.05}
+.page-hero h1{max-width:18ch;font-size:clamp(2.5rem,1.5rem + 4vw,4.4rem);line-height:1.05}
 .page-hero .statement{max-width:38rem;margin-top:1.5rem}
 .crumbs,.js .crumbs{display:block;position:static;padding:0;border:0;background:none;margin-bottom:clamp(1.75rem,1rem + 3vw,3.5rem);font-size:.95rem;color:var(--muted)}
 .crumbs ol{display:flex;flex-wrap:wrap;margin:0;padding:0;list-style:none}
@@ -176,3 +176,4 @@ h1 .role{display:block;font-family:var(--sans);line-height:1.4;letter-spacing:0}
 
 /* Comfortable tap targets */
 .certs a,.email a,.routes a,footer a,.cookie-settings{display:inline-block;padding-block:.25rem}
+.note{margin-top:1.5rem;max-width:44rem;color:var(--muted)}
