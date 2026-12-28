@@ -20,3 +20,10 @@ The canonical URL, social image, structured data, sitemap and robots.txt all use
 - Colours and layout: `assets/style.css`
 - Google Analytics ID and cookie choice: `assets/consent.js` (empty ID means no banner and no tracking). Keep `privacy.html` in step with it.
 - After a real content change, update `dateModified` in `index.html` to the real time and `lastmod` in `sitemap.xml`.
+
+## Substack articles (automatic)
+
+`.github/workflows/substack.yml` runs `scripts/update_insights.py` twice a day (10:47 and 18:47 UTC). It shows the latest four public articles between the `substack:start` and `substack:end` comments in `index.html`: title, cover, summary, date and link, never the full text. Do not edit between those comments by hand.
+
+- To run it straight away: Actions > Show new Substack articles > Run workflow.
+- GitHub can pause scheduled workflows in a public repository after 60 days without activity. If that happens, open Actions and enable it again.
